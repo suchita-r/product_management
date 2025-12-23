@@ -6,6 +6,7 @@ import { Notifications } from "@mantine/notifications";
 import { BrowserRouter } from "react-router-dom";
 import "@mantine/core/styles.css";
 import "@mantine/notifications/styles.css";
+import "@mantine/charts/styles.css";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
